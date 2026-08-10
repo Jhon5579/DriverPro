@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="Theme.DriverPro" parent="android:Theme.Material.NoActionBar">
+
+        <item name="android:statusBarColor">@color/dp_background</item>
+
+        <item name="android:navigationBarColor">@color/dp_background</item>
+
+        <item name="android:windowBackground">@color/dp_background</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+</resources>

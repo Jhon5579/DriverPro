@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Driver Pro</string>
+    <string name="tagline">Controle seus ganhos. Dirija melhor.</string>
+    <string name="disclaimer">O Driver Pro nao possui vinculo com Uber ou 99.</string>
+</resources>

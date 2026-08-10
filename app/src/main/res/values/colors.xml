@@ -1,0 +1,6 @@
+<resources>
+    <color name="dp_background">#0B0F10</color>
+    <color name="dp_green">#22C55E</color>
+    <color name="dp_yellow">#FACC15</color>
+    <color name="dp_red">#EF4444</color>
+</resources>
